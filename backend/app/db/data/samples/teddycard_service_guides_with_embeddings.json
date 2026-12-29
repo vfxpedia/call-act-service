@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sample_guide_001",
+    "document_type": "service_guide",
+    "category": "신용카드",
+    "title": "카드 분실 신고 (예시)",
+    "content": "(지어낸 예시) 분실 신고가 접수되면 카드 사용을 바로 멈춥니다.",
+    "text": "(지어낸 예시) 분실 신고가 접수되면 카드 사용을 바로 멈춥니다.",
+    "keywords": [
+      "분실",
+      "신고",
+      "정지"
+    ],
+    "metadata": {
+      "original_source": "sample",
+      "original_id": "sample_1",
+      "preprocessing_date": "2026-01-11",
+      "preprocessing_version": "1.0",
+      "original_category1": "신용카드",
+      "original_category2": "분실 신고",
+      "merged_from": [
+        "sample_1"
+      ],
+      "is_merged": false,
+      "merge_count": 1
+    },
+    "document_source": "sample",
+    "priority": "normal",
+    "usage_count": 0,
+    "last_used": null,
+    "embedding": [],
+    "structured": {
+      "title": "카드 분실 신고",
+      "content": "본인 확인 뒤 카드를 정지하고 재발급을 안내합니다.",
+      "systemPath": "고객관리 > 카드관리 > 분실신고",
+      "requiredChecks": [
+        "본인 확인",
+        "분실 시점 확인"
+      ],
+      "exceptions": [
+        "본인 확인이 안 되면 추가 인증이 필요합니다."
+      ],
+      "regulation": "(예시) 분실 처리 지침 1조",
+      "detailContent": "(지어낸 예시) 정지 뒤 재발급 신청 여부를 묻습니다.",
+      "fullTerms": "",
+      "time": "약 3분",
+      "note": ""
+    }
+  }
+]

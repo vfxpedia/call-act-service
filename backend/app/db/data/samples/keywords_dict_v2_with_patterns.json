@@ -1,0 +1,60 @@
+{
+  "keywords": {
+    "분실": {
+      "canonical": "분실",
+      "categories": [
+        {
+          "category": "분실",
+          "priority": 7,
+          "urgency": "high",
+          "context_hints": [],
+          "weight": 1.0
+        }
+      ],
+      "synonyms": [
+        "잃어버렸어요",
+        "분실신고"
+      ],
+      "variations": [],
+      "compound_patterns": [
+        {
+          "pattern": "분실.*재발급",
+          "priority": 8,
+          "category": "분실",
+          "keywords": [
+            "분실",
+            "재발급"
+          ]
+        }
+      ],
+      "ambiguity_resolution": {
+        "default_category": "분실",
+        "context_rules": []
+      }
+    },
+    "연회비": {
+      "canonical": "연회비",
+      "categories": [
+        {
+          "category": "연회비",
+          "priority": 5,
+          "urgency": "medium",
+          "context_hints": [],
+          "weight": 1.0
+        }
+      ],
+      "synonyms": [
+        "연 회비"
+      ],
+      "variations": [],
+      "compound_patterns": [],
+      "ambiguity_resolution": {
+        "default_category": "연회비",
+        "context_rules": []
+      }
+    }
+  },
+  "metadata": {
+    "note": "형식을 보여 주는 예시. 실제 사전은 1,157개이며 담지 않았다."
+  }
+}

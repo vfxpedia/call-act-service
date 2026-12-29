@@ -1,0 +1,24 @@
+[
+  {
+    "id": "notice_sample_01",
+    "title": "시스템 점검 안내 (예시)",
+    "content": "(지어낸 예시) 새벽 2시부터 4시까지 점검합니다.",
+    "metadata": {
+      "original_source": "sample",
+      "original_id": "notice_sample_01",
+      "preprocessing_date": "2026-01-11",
+      "preprocessing_version": "1.0"
+    },
+    "category": "system",
+    "priority": "normal",
+    "start_date": "2026-01-01",
+    "end_date": "2026-01-02",
+    "status": "active",
+    "is_pinned": false,
+    "created_by": null,
+    "keywords": [
+      "점검"
+    ],
+    "embedding": []
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "CARD-SAMPLE-001",
+    "name": "테디 예시 카드",
+    "card_type": "credit",
+    "brand": "local",
+    "annual_fee_domestic": 10000,
+    "annual_fee_global": null,
+    "performance_condition": "전월 실적 30만원 이상",
+    "main_benefits": "편의점 5 % 할인",
+    "full_content": "(지어낸 예시) 편의점에서 5 % 할인됩니다. 전월 실적 30만원 이상일 때 적용됩니다.",
+    "status": "active",
+    "metadata": {
+      "original_source": "sample",
+      "original_file_name": "sample.md",
+      "preprocessing_date": "2026-01-11",
+      "preprocessing_version": "1.0",
+      "full_content": "(지어낸 예시) 편의점에서 5 % 할인됩니다."
+    },
+    "keywords": [
+      "테디예시카드",
+      "편의점",
+      "할인"
+    ],
+    "embedding": [],
+    "structured": {
+      "cardName": "테디 예시 카드",
+      "cardType": "신용카드",
+      "annualFee": {
+        "domestic": "10,000원",
+        "global": null
+      },
+      "mainBenefits": [
+        "편의점 5 % 할인"
+      ],
+      "benefitDetails": {
+        "pointAccrual": "",
+        "conditions": "전월 실적 30만원 이상",
+        "limit": "월 5,000원"
+      },
+      "performanceConditions": "전월 실적 30만원 이상",
+      "usageGuide": "국내 편의점에서 자동 적용",
+      "detailContent": "(지어낸 예시) 할인 한도는 월 5,000원입니다.",
+      "fullTerms": "",
+      "note": ""
+    }
+  }
+]

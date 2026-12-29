@@ -1,0 +1,28 @@
+[
+  {
+    "id": "hana_consultation_00001",
+    "consultation_id": "CS-HANA-00001",
+    "document_type": "consultation_transcript",
+    "title": "도난/분실 신청/해제 상담",
+    "content": "상담사: (지어낸 예시) 테디카드 상담원 [상담원명#1]입니다.\n손님: 지갑을 잃어버려서 카드를 막고 싶어요.\n상담사: [고객명#1] 고객님, [카드번호_구성요소#1] 카드가 맞으실까요?\n손님: 네, 맞아요.",
+    "metadata": {
+      "source_id": "00001",
+      "category": "도난/분실 신청/해제",
+      "keywords": [
+        "분실",
+        "정지"
+      ],
+      "slot_types": [
+        "상담원명",
+        "고객명",
+        "카드번호_구성요소"
+      ],
+      "scenario_tags": [
+        "분실신고"
+      ],
+      "summary": null,
+      "created_at": "2026-01-07T00:00:00"
+    },
+    "embedding": []
+  }
+]

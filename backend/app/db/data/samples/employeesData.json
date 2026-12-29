@@ -1,0 +1,28 @@
+[
+  {
+    "id": "EMP-001",
+    "name": "김다솔",
+    "team": "상담1팀",
+    "position": "사원",
+    "consultations": 0,
+    "fcr": 0,
+    "avgTime": "0:00",
+    "rank": 1,
+    "status": "active",
+    "email": "emp001@teddycard.example",
+    "hire_date": "2024-01-02"
+  },
+  {
+    "id": "EMP-002",
+    "name": "이가온",
+    "team": "상담2팀",
+    "position": "대리",
+    "consultations": 0,
+    "fcr": 0,
+    "avgTime": "0:00",
+    "rank": 2,
+    "status": "active",
+    "email": "emp002@teddycard.example",
+    "hire_date": "2023-01-02"
+  }
+]
